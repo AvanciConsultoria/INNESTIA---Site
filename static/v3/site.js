@@ -16,7 +16,7 @@
     const url=new URL(a.href,location.href);
     return [url.pathname===location.pathname&&url.hash ? document.getElementById(url.hash.slice(1)):null,a];
   }).filter(([el])=>el);
-  const groups=[pairs('.method-nav a'),pairs('.page-index a')].filter(x=>x.length);
+  const groups=[pairs('.method-nav:not([data-carousel-tabs]) a'),pairs('.page-index a')].filter(x=>x.length);
   const hero=document.querySelector('.hero-graphic');
   const nativeProgress=window.CSS?.supports('animation-timeline: scroll(root block)');
   let frame=0;
@@ -34,7 +34,7 @@
       const line=innerHeight*.42;
       let active=group[0][1];
       for(const [el,a] of group){if(el.getBoundingClientRect().top<=line)active=a;}
-      for(const [,a] of group){if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}
+      for(const [,a] of group){if(a.closest('[data-carousel-tabs]'))continue;if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}
     }
   }
   const queue=()=>{if(!frame)frame=requestAnimationFrame(draw);};

@@ -17,22 +17,30 @@
 <meta property="og:image:alt" content="Identidade visual da INNESTIA">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/static/v2/site.css">
-<link rel="stylesheet" href="/static/v3/editorial.css">
-<script src="/static/v3/site.js" defer></script>
+<link rel="stylesheet" href="/static/v3/editorial.css?v=20261216">
+<script src="/static/v3/site.js?v=20261216" defer></script>
 
-</head>
+<style>
+.revisao-frentes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-bottom:2rem}
+.revisao-frentes .editorial-card{padding:clamp(1.25rem,3vw,2.25rem);background:#fffdf8;border:1px solid #dad4c8}
+.revisao-frentes h3{font-family:Georgia,serif;font-size:clamp(1.45rem,2.6vw,2.1rem);line-height:1.12;margin:.5rem 0 .85rem}
+.revisao-frentes .mini{font-size:.82rem;letter-spacing:.11em;color:#685129}
+.revisao-entrega{max-width:58rem;margin:0 0 1.5rem}.revisao-frentes a{display:inline-block;margin-top:.7rem}
+[aria-disabled="true"]{opacity:.7}
+@media(max-width:680px){.revisao-frentes{grid-template-columns:1fr}}
+</style></head>
 <body class="inner">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top" id="topo"><div class="progress" aria-hidden="true"><span></span></div>
-<div class="shell top-inner"><a href="/" class="wordmark" aria-label="INNESTIA: página inicial"><img src="/static/brand-v8.svg" alt="INNESTIA" width="170" height="50"></a>
+<div class="shell top-inner"><div class="brand-lockup"><a href="/" class="wordmark" aria-label="INNESTIA: página inicial"><img src="/static/brand-header-original.svg?v=20261216" alt="INNESTIA" width="2048" height="1152"></a></div>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">+</span></button>
-<nav id="menu" aria-label="Navegação principal"><a href="/#capacidades">Pilares</a><a href="/servicos/">Serviços</a><a href="/#atuacao">Áreas de atuação</a><a href="/metodologia/">Método</a><a href="/sobre/">Sobre</a><a href="/contato/" class="nav-cta">Converse conosco</a></nav></div></header>
+<nav id="menu" aria-label="Navegação principal"><a href="/#capacidades">Pilares</a><a href="/servicos/">Serviços</a><a href="/#diagnostico">Frentes de atuação</a><a href="/index.html#metodo">Método</a><a href="/sobre/">Sobre</a><a href="/contato/" class="nav-cta">Converse conosco</a></nav></div></header>
 <main id="conteudo" tabindex="-1"><span id="principal" aria-hidden="true"></span><section class="detail-hero"><div class="shell">
 <nav class="breadcrumbs" aria-label="Localização na página"><ol><li><a href="/">Início</a></li><li aria-current="page">Página não encontrada</li></ol></nav><div class="detail-hero-grid"><div class="detail-intro">
 <p class="eyebrow"><span></span>ERRO 404</p><h1>Página não encontrada</h1><p>O endereço pode ter mudado ou não estar disponível.</p><div class="actions"><a class="btn btn-gold" href="/">Voltar ao início</a><a class="text-link on-dark" href="/servicos/">Conheça os serviços</a></div></div></div>
 </div></section></main>
 <footer class="footer"><div class="shell footer-inner">
-<div><a href="/" aria-label="INNESTIA: página inicial"><img width="155" height="46" src="/static/brand-v8.svg" alt="INNESTIA"></a><p>Business · Engineering · Intelligence</p></div>
+<div><a href="/" aria-label="INNESTIA: página inicial"><img class="footer-brand" width="420" height="236" src="/static/brand-v8.svg" alt="INNESTIA · Business · Engineering · Intelligence"></a></div>
 <nav aria-label="Rodapé"><a href="https://www.linkedin.com/company/innestia/">LinkedIn</a><a href="/contato/">Contato</a><a href="/politica/">Privacidade</a><a href="/termos/">Termos</a></nav><p>Paraná · Brasil</p>
 </div></footer>
 </body></html>
